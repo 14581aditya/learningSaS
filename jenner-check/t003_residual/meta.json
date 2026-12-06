@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_residual",
+  "source_file": "Residual.sas",
+  "source_blob_sha": "08801bbcf16b7d87cbf3034a2cfb6663221ec922",
+  "source_commit": "016f2e8eba8b8a5cfb57320635ffa260b6a1066b",
+  "notes": "Fat gain vs NEA: PROC UNIVARIATE, SGPLOT, REG; script unmodified, inline data"
+}

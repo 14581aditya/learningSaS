@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-06T14:49:14.262378Z",
+  "_captured_run_id": "r_5df3a20751554347a53bce6be0fdd627",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.ONE has 16 observations and 2 variables.",
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: PROC SGPLOT data=WORK.ONE"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

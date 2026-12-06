@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_program_2",
+  "source_file": "Program 2.sas",
+  "source_blob_sha": "36444bc6fc18ac5520ca077af8b0a17b6580c8e6",
+  "source_commit": "016f2e8eba8b8a5cfb57320635ffa260b6a1066b",
+  "notes": "Normal QQ plot of task times via PROC UNIVARIATE; script unmodified, inline data"
+}

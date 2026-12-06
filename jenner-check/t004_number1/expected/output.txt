@@ -1,0 +1,96 @@
+                                                   The Jenner System                14:48 Sunday, December 6, 2026     1
+
+                                                 Obs    Group    scores
+
+                                                   1     CG        24
+                                                   2     CG        43
+                                                   3     CG        58
+                                                   4     CG        71
+                                                   5     CG        43
+                                                   6     CG        49
+                                                   7     CG        61
+                                                   8     CG        44
+                                                   9     CG        67
+                                                  10     CG        49
+                                                  11     CG        53
+                                                  12     CG        56
+                                                  13     CG        59
+                                                  14     CG        52
+                                                  15     CG        62
+                                                  16     CG        54
+                                                  17     CG        57
+                                                  18     CG        33
+                                                  19     CG        46
+                                                  20     CG        43
+                                                  21     CG        57
+                                                  22     TG        42
+                                                  23     TG        43
+                                                  24     TG        55
+                                                  25     TG        26
+                                                  26     TG        62
+                                                  27     TG        37
+                                                  28     TG        33
+                                                  29     TG        41
+                                                  30     TG        19
+                                                  31     TG        54
+                                                  32     TG        20
+                                                  33     TG        85
+                                                  34     TG        46
+                                                  35     TG        10
+                                                  36     TG        17
+                                                  37     TG        60
+                                                  38     TG        53
+                                                  39     TG        42
+                                                  40     TG        37
+                                                  41     TG        42
+                                                  42     TG        55
+                                                  43     TG        28
+                                                  44     TG        48
+
+
+                                                   The Jenner System                14:48 Sunday, December 6, 2026     2
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : scores
+
+                               N
+                 Group       Obs     N            Mean         Std Dev         Minimum         Maximum
+                 -------------------------------------------------------------------------------------
+                 CG           21    21      51.4761905      11.0073568      24.0000000      71.0000000
+
+                 TG           23    23      41.5217391      17.1487332      10.0000000      85.0000000
+                 -------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System                14:48 Sunday, December 6, 2026     3
+
+                                                  The TTEST Procedure
+                                                   Variable:  scores
+
+                 Group       Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 CG                               21   51.4762   11.0074    2.4020   24.0000   71.0000
+                 TG                               23   41.5217   17.1487    3.5758   10.0000   85.0000
+                 Diff (1-2)  Pooled                     9.9545   14.5512    4.3919                    
+                 Diff (1-2)  Satterthwaite              9.9545              4.3076                    
+
+                                                         99% CL Mean                  99% CL Std Dev
+                 Group       Method             Mean     Lower     Upper   Std Dev     Lower     Upper
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 CG                          51.4762   44.6417   58.3107   11.0074    7.7837   18.0547
+                 TG                          41.5217   31.4425   51.6009   17.1487   12.2954   27.3601
+                 Diff (1-2)  Pooled           9.9545   -1.8952   21.8041   14.5512   11.3252   20.0424
+                 Diff (1-2)  Satterthwaite    9.9545   -1.7283   21.6372                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            42      2.27    0.0286
+                                 Satterthwaite  Unequal      37.855      2.31    0.0264
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        22        20      2.43    0.0507
+

@@ -1,0 +1,42 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data one;
+5          input Group $ scores;
+6          datalines;
+51         ;
+NOTE: DATA WORK.ONE
+
+NOTE: Processing inline DATALINES (44 lines)
+
+NOTE: The data set WORK.ONE has 44 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+52         PROC PRINT DATA= ONE;
+53         proc means data = one;
+NOTE: PROC PRINT data=WORK.ONE
+
+
+NOTE: There were 44 observations read from the data set WORK.ONE.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+54         class group;
+55         var scores;
+56         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+57         proc ttest data=one alpha = 0.01;
+58         class group;
+59         var scores;
+60         run;
+NOTE: PROC TTEST data=WORK.ONE
+
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+61         quit;
+62

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_number1",
+  "source_file": "number1.sas",
+  "source_blob_sha": "3f2d94e1a38886f65294f8fea0eea2b2cd29f914",
+  "source_commit": "016f2e8eba8b8a5cfb57320635ffa260b6a1066b",
+  "notes": "Group comparison: PROC PRINT/MEANS/TTEST; script unmodified, inline data"
+}

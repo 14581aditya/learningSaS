@@ -1,0 +1,27 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data Time;
+5          input Time @@;
+6          label Time = 'Time taken';
+7          datalines;
+25         ;
+NOTE: DATA WORK.TIME
+
+NOTE: Processing inline DATALINES (17 lines)
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.TIME has 189 observations and 1 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+26         title
+27         'Normal Quantile-Quantile Plot for Time in every Country';
+28         proc univariate data=Time noprint;
+29         qqplot Time / normal (mu=est sigma=est)
+30         odstitle = title
+31         square;
+32         run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_qqplot_time.svg

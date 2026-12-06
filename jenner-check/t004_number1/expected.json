@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-06T14:49:14.263251Z",
+  "_captured_run_id": "r_5bccc3252d754ca4931a158222e32fa5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.ONE has 44 observations and 2 variables.",
+    "NOTE: PROC PRINT data=WORK.ONE",
+    "NOTE: PROC PRINT elapsed:"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
