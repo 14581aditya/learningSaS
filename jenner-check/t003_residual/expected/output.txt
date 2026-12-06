@@ -1,0 +1,231 @@
+                     Fat gain versus increase in Nonexercise activity                    1
+                                                      14:48 Sunday, December 6, 2026
+
+                                 The UNIVARIATE Procedure
+                             Variable:  Nonexercise_activity
+
+                                         Moments
+
+             N                          16    Sum Weights                 16
+             Mean                   324.75    Sum Observations          5196
+             Std Deviation      257.656748    Variance                 66387
+             Skewness           -0.3065158    Kurtosis            -1.2799436
+             Uncorrected SS        2683206    Corrected SS            995805
+             Coeff Variation    79.3400303    Std Error Mean      64.4141871
+
+
+                                Basic Statistical Measures
+ 
+                      Location                    Variability
+
+                  Mean     324.7500     Std Deviation          257.65675
+                  Median   373.5000     Variance                   66387
+                  Mode           .      Range                  784.00000
+                                        Interquartile Range    414.00000
+
+
+                                Tests for Location: Mu0=0
+ 
+                     Test           -Statistic-    -----p Value------
+
+                     Student's t    t  5.041591    Pr > |t|    0.0001
+                     Sign           M         5    Pr >= |M|   0.0213
+                     Signed Rank    S        62    Pr >= |S|   0.0004
+
+                                 Quantiles (Definition 5)
+
+                                 Level       Quantile
+                                 ----------  --------
+                                 100% Max       690.0
+                                 99%            690.0
+                                 95%            690.0
+                                 90%            620.0
+                                 75% Q3         553.0
+                                 50% Median     373.5
+                                 25% Q1         139.0
+                                 10%            -57.0
+                                 5%             -94.0
+                                 1%             -94.0
+                                 0% Min         -94.0
+
+                                   Extreme Observations         
+
+                                Lowest             Highest
+                             Value       Obs     Value       Obs
+                          --------  --------  --------  --------
+                               -94         1       535        12
+                               -57         2       571        13
+                               -29         3       580        14
+                               135         4       620        15
+                               143         5       690        16
+
+
+                                 The UNIVARIATE Procedure
+                                      Variable:  Fat
+
+                                         Moments
+
+             N                          16    Sum Weights                 16
+             Mean                   2.3875    Sum Observations          38.2
+             Std Deviation      1.13893225    Variance            1.29716667
+             Skewness            -0.059323    Kurtosis            -1.0706508
+             Uncorrected SS         110.66    Corrected SS           19.4575
+             Coeff Variation    47.7039685    Std Error Mean      0.28473306
+
+
+                                Basic Statistical Measures
+ 
+                      Location                    Variability
+
+                  Mean     2.387500     Std Deviation            1.13893
+                  Median   2.350000     Variance                 1.29717
+                  Mode           .      Range                    3.80000
+                                        Interquartile Range      1.95000
+
+
+                                Tests for Location: Mu0=0
+ 
+                     Test           -Statistic-    -----p Value------
+
+                     Student's t    t  8.385047    Pr > |t|    <.0001
+
+                     Fat gain versus increase in Nonexercise activity                    2
+                                                      14:48 Sunday, December 6, 2026
+
+                                 The UNIVARIATE Procedure
+
+                     Sign           M         8    Pr >= |M|   <.0001
+                     Signed Rank    S        68    Pr >= |S|   <.0001
+
+                                 Quantiles (Definition 5)
+
+                                 Level       Quantile
+                                 ----------  --------
+                                 100% Max        4.20
+                                 99%             4.20
+                                 95%             4.20
+                                 90%             3.80
+                                 75% Q3          3.40
+                                 50% Median      2.35
+                                 25% Q1          1.45
+                                 10%             1.00
+                                 5%              0.40
+                                 1%              0.40
+                                 0% Min          0.40
+
+                                   Extreme Observations         
+
+                                Lowest             Highest
+                             Value       Obs     Value       Obs
+                          --------  --------  --------  --------
+                               0.4        14       3.2         5
+                               1.0        13       3.6         6
+                               1.1        16       3.7         3
+                               1.3         8       3.8         9
+                               1.6        11       4.2         1
+
+
+                     Fat gain versus increase in Nonexercise activity                    3
+                                                      14:48 Sunday, December 6, 2026
+
+                                    The REG Procedure
+
+                                    Correlation Matrix                 
+
+                   Variable              Nonexercise_activity       Fat
+                   --------------------  --------------------  --------
+                   Nonexercise_activity               1.00000  -0.77856
+                   Fat                               -0.77856   1.00000
+
+                                    The REG Procedure
+                                      Model: MODEL1                                       
+                                 Dependent Variable: Fat                                  
+
+                          Number of Observations Read        16
+                          Number of Observations Used        16
+
+                                  Analysis of Variance                       
+
+                                        Sum of     Mean
+            Source                 DF   Squares    Square   F Value    Pr > F
+            ---------------  --------  --------  --------  --------  --------
+            Model                   1  11.79415  11.79415     21.55    0.0004
+            Error                  14   7.66335   0.54738                    
+            Corrected Total        15  19.45750                              
+
+                Root MSE             0.73985    R-Square            0.6061
+                Dependent Mean       2.38750    Adj R-Sq            0.5780
+                Coeff Var           30.98860
+
+                                   Parameter Estimates                             
+
+       Variable                    DF  Estimate  Standard Error   t Value  Pr > |t|
+       --------------------  --------  --------  --------------  --------  --------
+       Intercept                    1   3.50512         0.30362     11.54    <.0001
+       Nonexercise_activity         1  -0.00344      0.00074141     -4.64    0.0004
+
+                                    Output Statistics                                
+
+                                          Std                                        
+                                        Error                 Std                    
+               Dependent  Predicted      Mean               Error   Student          
+          Obs   Variable      Value   Predict  Residual  Residual  Residual  Cook's D
+     --------  ---------  ---------  --------  --------  --------  --------  --------
+            1        4.2     3.8286    0.3614    0.3714     0.646     0.575     0.052
+            2        3.0     3.7013    0.3381   -0.7013     0.658    -1.066     0.150
+            3        3.7     3.6049    0.3209    0.0951     0.667     0.143     0.002
+            4        2.7     3.0405    0.2324   -0.3405     0.702    -0.485     0.013
+            5        3.2     3.0130    0.2288    0.1870     0.704     0.266     0.004
+            6        3.6     2.9855    0.2254    0.6145     0.705     0.872     0.039
+            7        2.4     2.6620    0.1942   -0.2620     0.714    -0.367     0.005
+            8        1.3     2.2834    0.1863   -0.9834     0.716    -1.373     0.064
+            9        3.8     2.1561    0.1916    1.6439     0.715     2.300     0.190
+           10        1.7     1.8773    0.2152   -0.1773     0.708    -0.250     0.003
+           11        1.6     1.8326    0.2202   -0.2326     0.706    -0.329     0.005
+           12        2.2     1.6639    0.2419    0.5361     0.699     0.767     0.035
+           13        1.0     1.5400    0.2599   -0.5400     0.693    -0.780     0.043
+           14        0.4     1.5091    0.2646   -1.1091     0.691    -1.605     0.189
+           15        2.3     1.3714    0.2866    0.9286     0.682     1.361     0.164
+           16        1.1     1.1305    0.3279   -0.0305     0.663    -0.046     0.000
+
+                                   Residual Statistics          
+
+                                       
+                         Sum of Residuals                      0
+                         Sum of Squared Residuals        7.66335
+                         Predicted Residual SS (PRESS)   9.62306
+
+
+                     Fat gain versus increase in Nonexercise activity                    4
+                                                      14:48 Sunday, December 6, 2026
+
+                  Plot of RESIDUAL*Nonexercise_activity                   
+    Symbol used is 'o'.
+
+ 2 +                                                                      
+   |                                                                      
+   |                                         o                            
+   |                                                                      
+   |                                                                      
+ 1 +                                                                      
+   |                                                         o            
+   |                        o                                             
+   |                                                   o                  
+   |       o                                                              
+ 0 +            o           o                                             
+   |                                              o              o        
+   |                       o       o               o                      
+   |                                                     o                
+   |          o                                                           
+   |                                                                      
+-1 +                                      o               o               
+   |                                                                      
+   |                                                                      
+   |                                                                      
+   |                                                                      
+-2 +                                                                      
+   ++-------------+-------------+------------+-------------+-------------+
+   -200            0            200          400           600           800
+                              Nonexercise_activity
+
+
